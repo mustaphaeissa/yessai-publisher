@@ -9,8 +9,11 @@
     "test-story.jpg"
    ],
    "caption": "",
-   "status": "approved",
-   "note": "pipeline test; delete the story afterwards"
+   "status": "published",
+   "note": "pipeline test; delete the story afterwards",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4052088151967002915",
+   "media_id": "18476607121138906",
+   "published_at": "2026-12-14T16:42:49+00:00"
   }
  ]
 }
