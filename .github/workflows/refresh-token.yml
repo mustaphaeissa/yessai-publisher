@@ -1,0 +1,11 @@
+name: refresh-token
+on:
+  schedule: [{cron: '0 6 1 * *'}]   # monthly
+  workflow_dispatch: {}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 refresh_token.py
+        env: {IG_TOKEN: '${{ secrets.IG_TOKEN }}', GH_ADMIN_TOKEN: '${{ secrets.GH_ADMIN_TOKEN }}'}

@@ -1,0 +1,25 @@
+name: publish
+on:
+  schedule: [{cron: '*/15 * * * *'}]   # every 15 min (GitHub may run a few minutes late)
+  workflow_dispatch: {}
+permissions: {contents: write}
+concurrency: {group: publish, cancel-in-progress: false}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 publish.py
+        env: {IG_TOKEN: '${{ secrets.IG_TOKEN }}'}
+      - name: save results and remove posted media
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          q = json.load(open('queue/queue.json'))
+          live = {m for i in q['items'] if i.get('status') in ('approved', 'failed') for m in i['media']}
+          done = {m for i in q['items'] if i.get('status') in ('published', 'missed') for m in i['media']} - live
+          for m in done: subprocess.run(['gh', 'release', 'delete-asset', 'queue', m, '-y'], check=False)
+          PY
+          git config user.name "yessai-publisher"; git config user.email "actions@users.noreply.github.com"
+          git add queue/queue.json; git diff --cached --quiet || (git commit -m "publish run" && git push)
