@@ -1,7 +1,7 @@
 """Yessai publisher: posts approved, due items from queue/queue.json to Instagram (@yessai.studio).
 
-Runs in GitHub Actions every 15 minutes. Media live as assets of the GitHub release tagged "queue"
-(public URLs Meta can fetch). Supports REELS (incl. trial reels, cover frame), CAROUSEL (2-10 JPEG/MP4),
+Runs in GitHub Actions every 15 minutes. Media live in media/ of this public repo
+(raw URLs Meta can fetch) and are removed after posting. Supports REELS (incl. trial reels, cover frame), CAROUSEL (2-10 JPEG/MP4),
 IMAGE (feed) and STORIES (image or video; stickers are not possible through any API).
 Env: IG_TOKEN (secret), IG_USER_ID (default @yessai.studio 17841476776469421), API_VERSION (default v23.0), DRY_RUN=1 to test.
 """
@@ -24,7 +24,7 @@ def call(method, path, **params):
     except urllib.error.HTTPError as e:
         raise RuntimeError(f'{method} {path}: {e.code} {e.read().decode()[:400]}')
 
-def asset(name): return f'https://github.com/{REPO}/releases/download/queue/{urllib.parse.quote(name)}'
+def asset(name): return f'https://raw.githubusercontent.com/{REPO}/main/media/{urllib.parse.quote(name)}'
 def is_video(name): return name.lower().endswith(('.mp4', '.mov'))
 
 def wait(cid):

@@ -3,7 +3,7 @@
 Posts approved Instagram content for @yessai.studio on time: reels (incl. trial reels), carousels, feed images and stories.
 
 - `queue/queue.json`: the approved items (Claude adds them after the weekly batch approval).
-- Media: assets of the release tagged `queue` (deleted after posting).
+- Media: `media/` (raw URLs that Meta fetches); each file is deleted after it is posted.
 - `.github/workflows/publish.yml`: runs every 15 minutes and posts what is due (`publish.py`).
 - `.github/workflows/refresh-token.yml`: refreshes the Instagram token monthly.
 - Secrets: `IG_TOKEN` (Instagram API with Instagram Login, long-lived token), `GH_ADMIN_TOKEN` (fine-grained PAT, repo secrets read/write).

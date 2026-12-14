@@ -1,4 +1,16 @@
 {
  "about": "Approved Yessai posts. Claude adds items after the user's batch approval; the publish workflow posts them when due. status: approved | published | failed | missed. Times are ISO with +02:00 (Cairo).",
- "items": []
+ "items": [
+  {
+   "code": "TEST-01",
+   "type": "STORIES",
+   "publish_at": "2026-12-14T18:42:35+02:00",
+   "media": [
+    "test-story.jpg"
+   ],
+   "caption": "",
+   "status": "approved",
+   "note": "pipeline test; delete the story afterwards"
+  }
+ ]
 }
