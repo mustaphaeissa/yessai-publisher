@@ -1,6 +1,6 @@
 name: publish
 on:
-  schedule: [{cron: '*/15 * * * *'}]   # every 15 min (GitHub may run a few minutes late)
+  schedule: [{cron: '4,19,34,49 * * * *'}]   # every 15 min, off the busy :00/:15 marks (GitHub may run a few minutes late)
   workflow_dispatch: {}
 permissions: {contents: write}
 concurrency: {group: publish, cancel-in-progress: false}
