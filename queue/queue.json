@@ -145,6 +145,42 @@
    ],
    "caption": "",
    "status": "approved"
+  },
+  {
+   "code": "C-001",
+   "type": "CAROUSEL",
+   "publish_at": "2026-12-18T17:00:00+02:00",
+   "media": [
+    "C-001_01.jpg",
+    "C-001_02.jpg",
+    "C-001_03.jpg",
+    "C-001_04.jpg",
+    "C-001_05.jpg",
+    "C-001_06.jpg",
+    "C-001_07.jpg",
+    "C-001_08.jpg",
+    "C-001_09.jpg"
+   ],
+   "caption": "Waterfront design, one section from street to sea.\n\nSlow the car.\nLet the rain in.\nShade the walk.\nThen step back.\n\nThe sea never needed our help. The way to it did.\n\nSend this to someone working on a waterfront.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #waterfront #publicrealm",
+   "status": "approved",
+   "note": "From street to sea"
+  },
+  {
+   "code": "C-002",
+   "type": "CAROUSEL",
+   "publish_at": "2026-12-23T18:30:00+02:00",
+   "media": [
+    "C-002_01.jpg",
+    "C-002_02.jpg",
+    "C-002_03.jpg",
+    "C-002_04.jpg",
+    "C-002_05.jpg",
+    "C-002_06.jpg",
+    "C-002_07.jpg"
+   ],
+   "caption": "Skimmer, overflow and infinity pools, compared.\n\nEvery pool ends somewhere.\nAt a wall. At your feet. At the sky.\n\nChoose the edge before the tiles.\n\nSend this to someone planning a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #infinitypool",
+   "status": "approved",
+   "note": "Three ways to end a pool"
   }
  ]
 }
