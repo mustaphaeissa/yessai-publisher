@@ -244,8 +244,15 @@
    "platforms": [
     "FB"
    ],
-   "status": "approved",
-   "note": "Facebook catch-up"
+   "status": "failed",
+   "note": "Facebook catch-up",
+   "results": {
+    "FB": {
+     "status": "failed",
+     "error": "FB POST 791722430691131/feed: 400 {\"error\":{\"message\":\"Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aesfgnxb1dbtKXRr12eF7eeXusnt0hi5yFx3LiQxjMsrGgJPz5hWm2nF2YCwvwAFYvaUHlTFjtgD9enBRyE5ytqB9DXwSlmGuXnWvrKRrJlHeqJxDM8XPOy81b0FMRcGIMbfflWqb_VuUSq_OiHr6I4iK94z_M7bftYX4zMXhlIimb_s-uc5xHvf"
+    }
+   },
+   "error": "FB: FB POST 791722430691131/feed: 400 {\"error\":{\"message\":\"Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aesfgnxb1dbtKXRr12eF7eeXusnt0hi5yFx3LiQxjMsrGgJPz5hWm2nF2YCwvwAFYvaUHlTFjtgD9enBRyE5ytqB9DXwSlmGuXnWvrKRrJlHeqJxDM8XPOy81b0FMRcGIMbfflWqb_VuUSq_OiHr6I4iK94z_M7bftYX4zMXhlIimb_s-uc5xHvf"
   },
   {
    "code": "R-001-FB",
