@@ -4,7 +4,7 @@ Runs in GitHub Actions every 15 minutes. Media live in media/ of this public rep
 (raw URLs Meta can fetch) and are removed after posting. Supports REELS (incl. trial reels, cover frame), CAROUSEL (2-10 JPEG/MP4),
 IMAGE (feed) and STORIES (image or video; stickers are not possible through any API).
 Per item, "platforms": ["IG"] (default), ["FB"] or ["IG", "FB"]; results per platform in item["results"].
-Facebook: REELS, IMAGE and CAROUSEL (images only); STORIES stay Instagram-only for now.
+Facebook: REELS, IMAGE, CAROUSEL (images only) and STORIES (image or video).
 Env: IG_TOKEN, FB_PAGE_TOKEN (system-user token; the Page token is fetched from it), FB_PAGE_ID (default 791722430691131), IG_USER_ID (default @yessai.studio 17841476776469421), API_VERSION (default v23.0), DRY_RUN=1 to test.
 """
 import json, os, sys, time, datetime as dt, urllib.request, urllib.parse
@@ -108,8 +108,23 @@ def fb_post(item):
             if st.get('video_status') == 'error': raise RuntimeError(f'FB reel {vid} error: {st}')
             time.sleep(10)
         pid = vid
+    elif t == 'STORIES':
+        if is_video(m[0]):
+            start = fb('POST', f'{FB_PAGE}/video_stories', upload_phase='start'); vid = start['video_id']
+            req = urllib.request.Request(start.get('upload_url') or f'https://rupload.facebook.com/video-upload/v23.0/{vid}', method='POST',
+                                         headers={'Authorization': f'OAuth {fb_token()}', 'file_url': asset(m[0])})
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r: up = json.load(r)
+            except urllib.error.HTTPError as e:
+                raise RuntimeError(f'FB story upload: {e.code} {e.read().decode()[:400]}')
+            if not up.get('success'): raise RuntimeError(f'FB story upload: {up}')
+            r = fb('POST', f'{FB_PAGE}/video_stories', upload_phase='finish', video_id=vid)
+        else:
+            photo = fb('POST', f'{FB_PAGE}/photos', url=asset(m[0]), published='false')['id']
+            r = fb('POST', f'{FB_PAGE}/photo_stories', photo_id=photo)
+        return r.get('post_id') or r.get('id'), None
     else:
-        raise ValueError(f'{t} is not posted to Facebook (stories stay Instagram-only for now)')
+        raise ValueError(f'{t} is not posted to Facebook')
     link = fb('GET', pid, fields='permalink_url').get('permalink_url')
     return pid, link
 

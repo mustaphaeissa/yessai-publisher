@@ -137,7 +137,11 @@
     "S-010_Sat19-1200-napkin.mp4"
    ],
    "caption": "",
-   "status": "approved"
+   "status": "approved",
+   "platforms": [
+    "IG",
+    "FB"
+   ]
   },
   {
    "code": "R-002",
@@ -204,7 +208,61 @@
    ],
    "caption": "Skimmer, overflow and infinity pools, compared.\n\nEvery pool ends somewhere.\nAt a wall. At your feet. At the sky.\n\nChoose the edge before the tiles.\n\nSend this to someone planning a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #infinitypool",
    "status": "approved",
-   "note": "Three ways to end a pool"
+   "note": "Three ways to end a pool",
+   "platforms": [
+    "IG",
+    "FB"
+   ]
+  },
+  {
+   "code": "C-001-FB",
+   "type": "CAROUSEL",
+   "publish_at": "2026-12-18T20:30:00+02:00",
+   "media": [
+    "C-001_01.jpg",
+    "C-001_02.jpg",
+    "C-001_03.jpg",
+    "C-001_04.jpg",
+    "C-001_05.jpg",
+    "C-001_06.jpg",
+    "C-001_07.jpg",
+    "C-001_08.jpg",
+    "C-001_09.jpg"
+   ],
+   "caption": "Waterfront design, one section from street to sea.\n\nSlow the car.\nLet the rain in.\nShade the walk.\nThen step back.\n\nThe sea never needed our help. The way to it did.\n\nSend this to someone working on a waterfront.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #waterfront #publicrealm",
+   "platforms": [
+    "FB"
+   ],
+   "status": "approved",
+   "note": "Facebook catch-up"
+  },
+  {
+   "code": "R-001-FB",
+   "type": "REELS",
+   "publish_at": "2026-12-19T18:30:00+02:00",
+   "media": [
+    "R-001.mp4"
+   ],
+   "caption": "Deck-level overflow pools, explained.\n\nNo edge.\nNo line.\nJust water, held to the brim.\n\nSend this to someone building a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #overflowpool",
+   "platforms": [
+    "FB"
+   ],
+   "status": "approved",
+   "note": "Facebook catch-up"
+  },
+  {
+   "code": "R-002-FB",
+   "type": "REELS",
+   "publish_at": "2026-12-20T18:30:00+02:00",
+   "media": [
+    "R-002.mp4"
+   ],
+   "caption": "Infinity-edge pools, explained.\n\nWhere the water ends,\nthe sea begins.\nOne wall, lowered with care.\nA waterfall nobody sees.\n\nSend this to someone with a sea view.\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #infinitypool #pooldesign",
+   "platforms": [
+    "FB"
+   ],
+   "status": "approved",
+   "note": "Facebook catch-up"
   }
  ]
 }
