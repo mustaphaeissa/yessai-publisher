@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 publish.py
-        env: {IG_TOKEN: '${{ secrets.IG_TOKEN }}'}
+        env: {IG_TOKEN: '${{ secrets.IG_TOKEN }}', FB_PAGE_TOKEN: '${{ secrets.FB_PAGE_TOKEN }}'}
       - name: save results and remove posted media
         run: |
           python3 - <<'PY'

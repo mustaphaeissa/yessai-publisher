@@ -1,0 +1,9 @@
+name: fb-check
+on: {workflow_dispatch: {}}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 fb_check.py
+        env: {FB_PAGE_TOKEN: '${{ secrets.FB_PAGE_TOKEN }}'}
