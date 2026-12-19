@@ -148,11 +148,28 @@
     "S-010_Sat19-1200-napkin.mp4"
    ],
    "caption": "",
-   "status": "approved",
+   "status": "published",
    "platforms": [
     "IG",
     "FB"
-   ]
+   ],
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18043535828845630",
+     "permalink": "https://www.instagram.com/stories/yessai.studio/4055509821934802296",
+     "published_at": "2026-12-19T10:00:16+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "987161360920498",
+     "permalink": null,
+     "published_at": "2026-12-19T10:00:16+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4055509821934802296",
+   "media_id": "18043535828845630",
+   "published_at": "2026-12-19T10:00:16+00:00"
   },
   {
    "code": "R-002",
