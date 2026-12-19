@@ -1,358 +1,369 @@
 {
-  "about": "Approved Yessai posts. Claude adds items after the user's batch approval; the publish workflow posts them when due. status: approved | published | failed | missed. Times are ISO with +02:00 (Cairo).",
-  "items": [
-    {
-      "code": "TEST-01",
-      "type": "STORIES",
-      "publish_at": "2026-12-14T18:42:35+02:00",
-      "media": [
-        "test-story.jpg"
-      ],
-      "caption": "",
-      "status": "published",
-      "note": "pipeline test; delete the story afterwards",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4052088151967002915",
-      "media_id": "18476607121138906",
-      "published_at": "2026-12-14T16:42:49+00:00"
-    },
-    {
-      "code": "S-004A",
-      "type": "STORIES",
-      "publish_at": "2026-12-15T09:30:00+02:00",
-      "media": [
-        "S-004A_Tue15-0930-detail.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4052629975919635132",
-      "media_id": "17938464165422436",
-      "published_at": "2026-12-15T10:38:51+00:00"
-    },
-    {
-      "code": "S-003",
-      "type": "STORIES",
-      "publish_at": "2026-12-14T22:26:22+02:00",
-      "media": [
-        "S-003_Tue15-1300-new-reel.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4052200793263406275",
-      "media_id": "18140285243508798",
-      "published_at": "2026-12-14T20:26:35+00:00"
-    },
-    {
-      "code": "S-004B",
-      "type": "STORIES",
-      "publish_at": "2026-12-15T20:00:00+02:00",
-      "media": [
-        "S-004B_Tue15-2000-quiz-answer.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4052851960858848238",
-      "media_id": "18117367931232287",
-      "published_at": "2026-12-15T18:00:20+00:00"
-    },
-    {
-      "code": "S-005",
-      "type": "STORIES",
-      "publish_at": "2026-12-16T12:30:00+02:00",
-      "media": [
-        "S-005_Wed16-1230-field-word.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4053350234959946602",
-      "media_id": "18107778275378784",
-      "published_at": "2026-12-16T10:30:17+00:00"
-    },
-    {
-      "code": "S-006",
-      "type": "STORIES",
-      "publish_at": "2026-12-16T19:00:00+02:00",
-      "media": [
-        "S-006_Wed16-1900-from-the-desk.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4053546589274649224",
-      "media_id": "17970103488247366",
-      "published_at": "2026-12-16T17:00:27+00:00"
-    },
-    {
-      "code": "S-007A",
-      "type": "STORIES",
-      "publish_at": "2026-12-17T09:30:00+02:00",
-      "media": [
-        "S-007A_Thu17-0930-a-or-b.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4053984398923464219",
-      "media_id": "18118935776034345",
-      "published_at": "2026-12-17T07:30:15+00:00"
-    },
-    {
-      "code": "S-007B",
-      "type": "STORIES",
-      "publish_at": "2026-12-17T20:00:00+02:00",
-      "media": [
-        "S-007B_Thu17-2000-a-or-b-answer.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4054301808934896893",
-      "media_id": "17927750262225877",
-      "published_at": "2026-12-17T18:00:17+00:00"
-    },
-    {
-      "code": "S-008A",
-      "type": "STORIES",
-      "publish_at": "2026-12-18T11:00:00+02:00",
-      "media": [
-        "S-008A_Fri18-1100-ask.jpg"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4054754628205481737",
-      "media_id": "18085492187370407",
-      "published_at": "2026-12-18T09:00:39+00:00"
-    },
-    {
-      "code": "S-009",
-      "type": "STORIES",
-      "publish_at": "2026-12-18T19:00:00+02:00",
-      "media": [
-        "S-009_Fri18-1900-still.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "results": {
-        "IG": {
-          "status": "published",
-          "id": "18020761943753062",
-          "permalink": "https://www.instagram.com/stories/yessai.studio/4054996130370217606",
-          "published_at": "2026-12-18T17:00:20+00:00"
-        }
-      },
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4054996130370217606",
-      "media_id": "18020761943753062",
-      "published_at": "2026-12-18T17:00:20+00:00"
-    },
-    {
-      "code": "S-010",
-      "type": "STORIES",
-      "publish_at": "2026-12-19T12:00:00+02:00",
-      "media": [
-        "S-010_Sat19-1200-napkin.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "platforms": [
-        "IG",
-        "FB"
-      ],
-      "results": {
-        "IG": {
-          "status": "published",
-          "id": "18043535828845630",
-          "permalink": "https://www.instagram.com/stories/yessai.studio/4055509821934802296",
-          "published_at": "2026-12-19T10:00:16+00:00"
-        },
-        "FB": {
-          "status": "published",
-          "id": "987161360920498",
-          "permalink": null,
-          "published_at": "2026-12-19T10:00:16+00:00"
-        }
-      },
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4055509821934802296",
-      "media_id": "18043535828845630",
-      "published_at": "2026-12-19T10:00:16+00:00"
-    },
-    {
-      "code": "R-002",
-      "type": "REELS",
-      "publish_at": "2026-12-17T18:30:00+02:00",
-      "media": [
-        "R-002.mp4"
-      ],
-      "caption": "Infinity-edge pools, explained.\n\nWhere the water ends,\nthe sea begins.\nOne wall, lowered with care.\nA waterfall nobody sees.\n\nSend this to someone with a sea view.\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #infinitypool #pooldesign",
-      "cover_ms": 3300,
-      "trial": null,
-      "status": "published",
-      "permalink": "https://www.instagram.com/reel/DhDnJBPyKj7/",
-      "media_id": "17922016062558342",
-      "published_at": "2026-12-17T16:30:21+00:00"
-    },
-    {
-      "code": "S-011",
-      "type": "STORIES",
-      "publish_at": "2026-12-17T18:45:00+02:00",
-      "media": [
-        "S-011_Thu17-1845-new-reel.mp4"
-      ],
-      "caption": "",
-      "status": "published",
-      "permalink": "https://www.instagram.com/stories/yessai.studio/4054263710339221393",
-      "media_id": "18036425594914996",
-      "published_at": "2026-12-17T16:45:13+00:00"
-    },
-    {
-      "code": "C-001",
-      "type": "CAROUSEL",
-      "publish_at": "2026-12-18T17:00:00+02:00",
-      "media": [
-        "C-001_01.jpg",
-        "C-001_02.jpg",
-        "C-001_03.jpg",
-        "C-001_04.jpg",
-        "C-001_05.jpg",
-        "C-001_06.jpg",
-        "C-001_07.jpg",
-        "C-001_08.jpg",
-        "C-001_09.jpg"
-      ],
-      "caption": "Waterfront design, one section from street to sea.\n\nSlow the car.\nLet the rain in.\nShade the walk.\nThen step back.\n\nThe sea never needed our help. The way to it did.\n\nSend this to someone working on a waterfront.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #waterfront #publicrealm",
-      "status": "published",
-      "note": "From street to sea",
-      "permalink": "https://www.instagram.com/p/DhGBsUMEYgS/",
-      "media_id": "17921712720261990",
-      "published_at": "2026-12-18T15:00:22+00:00"
-    },
-    {
-      "code": "C-002",
-      "type": "CAROUSEL",
-      "publish_at": "2026-12-22T18:30:00+02:00",
-      "media": [
-        "C-002_01.jpg",
-        "C-002_02.jpg",
-        "C-002_03.jpg",
-        "C-002_04.jpg",
-        "C-002_05.jpg",
-        "C-002_06.jpg",
-        "C-002_07.jpg"
-      ],
-      "caption": "Skimmer, overflow and infinity pools, compared.\n\nEvery pool ends somewhere.\nAt a wall. At your feet. At the sky.\n\nChoose the edge before the tiles.\n\nSend this to someone planning a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #infinitypool",
-      "status": "approved",
-      "note": "Three ways to end a pool",
-      "platforms": [
-        "IG",
-        "FB"
-      ]
-    },
-    {
-      "code": "C-001-FB",
-      "type": "CAROUSEL",
-      "publish_at": "2026-12-26T18:30:00+02:00",
-      "media": [
-        "C-001_01.jpg",
-        "C-001_02.jpg",
-        "C-001_03.jpg",
-        "C-001_04.jpg",
-        "C-001_05.jpg",
-        "C-001_06.jpg",
-        "C-001_07.jpg",
-        "C-001_08.jpg",
-        "C-001_09.jpg"
-      ],
-      "caption": "Waterfront design, one section from street to sea.\n\nSlow the car.\nLet the rain in.\nShade the walk.\nThen step back.\n\nThe sea never needed our help. The way to it did.\n\nSend this to someone working on a waterfront.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #waterfront #publicrealm",
-      "platforms": [
-        "FB"
-      ],
-      "status": "approved",
-      "note": "Facebook catch-up"
-    },
-    {
-      "code": "R-001-FB",
-      "type": "REELS",
-      "publish_at": "2026-12-19T18:30:00+02:00",
-      "media": [
-        "R-001.mp4"
-      ],
-      "caption": "Deck-level overflow pools, explained.\n\nNo edge.\nNo line.\nJust water, held to the brim.\n\nSend this to someone building a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #overflowpool",
-      "platforms": [
-        "FB"
-      ],
-      "status": "approved",
-      "note": "Facebook catch-up"
-    },
-    {
-      "code": "R-002-FB",
-      "type": "REELS",
-      "publish_at": "2026-12-20T18:30:00+02:00",
-      "media": [
-        "R-002.mp4"
-      ],
-      "caption": "Infinity-edge pools, explained.\n\nWhere the water ends,\nthe sea begins.\nOne wall, lowered with care.\nA waterfall nobody sees.\n\nSend this to someone with a sea view.\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #infinitypool #pooldesign",
-      "platforms": [
-        "FB"
-      ],
-      "status": "approved",
-      "note": "Facebook catch-up"
-    },
-    {
-      "code": "R-003",
-      "type": "REELS",
-      "publish_at": "2026-12-21T18:30:00+02:00",
-      "media": [
-        "R-003.mp4"
-      ],
-      "caption": "Pool skimmers, explained.\n\nThe water leaves quietly.\nThrough one small slot,\nit comes back clean.\n\nSend this to someone building a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #swimmingpool",
-      "cover_ms": 3500,
-      "trial": null,
-      "platforms": [
-        "IG",
-        "FB"
-      ],
-      "status": "approved",
-      "note": "approved in chat 19 Dec (preview v8)"
-    },
-    {
-      "code": "S-012",
-      "type": "STORIES",
-      "publish_at": "2026-12-20T19:00:00+02:00",
-      "media": [
-        "S-012_Sun20-1900-behind-the-reel.mp4"
-      ],
-      "caption": "",
-      "platforms": [
-        "IG",
-        "FB"
-      ],
-      "status": "approved",
-      "note": "approved in the 19 Dec batch"
-    },
-    {
-      "code": "S-013",
-      "type": "STORIES",
-      "publish_at": "2026-12-21T10:00:00+02:00",
-      "media": [
-        "S-013_Mon21-1000-still.mp4"
-      ],
-      "caption": "",
-      "platforms": [
-        "IG",
-        "FB"
-      ],
-      "status": "approved",
-      "note": "approved in the 19 Dec batch"
-    },
-    {
-      "code": "S-014",
-      "type": "STORIES",
-      "publish_at": "2026-12-21T18:45:00+02:00",
-      "media": [
-        "S-014_Mon21-1845-new-reel.mp4"
-      ],
-      "caption": "",
-      "platforms": [
-        "IG",
-        "FB"
-      ],
-      "status": "approved",
-      "note": "approved in the 19 Dec batch"
+ "about": "Approved Yessai posts. Claude adds items after the user's batch approval; the publish workflow posts them when due. status: approved | published | failed | missed. Times are ISO with +02:00 (Cairo).",
+ "items": [
+  {
+   "code": "TEST-01",
+   "type": "STORIES",
+   "publish_at": "2026-12-14T18:42:35+02:00",
+   "media": [
+    "test-story.jpg"
+   ],
+   "caption": "",
+   "status": "published",
+   "note": "pipeline test; delete the story afterwards",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4052088151967002915",
+   "media_id": "18476607121138906",
+   "published_at": "2026-12-14T16:42:49+00:00"
+  },
+  {
+   "code": "S-004A",
+   "type": "STORIES",
+   "publish_at": "2026-12-15T09:30:00+02:00",
+   "media": [
+    "S-004A_Tue15-0930-detail.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4052629975919635132",
+   "media_id": "17938464165422436",
+   "published_at": "2026-12-15T10:38:51+00:00"
+  },
+  {
+   "code": "S-003",
+   "type": "STORIES",
+   "publish_at": "2026-12-14T22:26:22+02:00",
+   "media": [
+    "S-003_Tue15-1300-new-reel.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4052200793263406275",
+   "media_id": "18140285243508798",
+   "published_at": "2026-12-14T20:26:35+00:00"
+  },
+  {
+   "code": "S-004B",
+   "type": "STORIES",
+   "publish_at": "2026-12-15T20:00:00+02:00",
+   "media": [
+    "S-004B_Tue15-2000-quiz-answer.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4052851960858848238",
+   "media_id": "18117367931232287",
+   "published_at": "2026-12-15T18:00:20+00:00"
+  },
+  {
+   "code": "S-005",
+   "type": "STORIES",
+   "publish_at": "2026-12-16T12:30:00+02:00",
+   "media": [
+    "S-005_Wed16-1230-field-word.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4053350234959946602",
+   "media_id": "18107778275378784",
+   "published_at": "2026-12-16T10:30:17+00:00"
+  },
+  {
+   "code": "S-006",
+   "type": "STORIES",
+   "publish_at": "2026-12-16T19:00:00+02:00",
+   "media": [
+    "S-006_Wed16-1900-from-the-desk.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4053546589274649224",
+   "media_id": "17970103488247366",
+   "published_at": "2026-12-16T17:00:27+00:00"
+  },
+  {
+   "code": "S-007A",
+   "type": "STORIES",
+   "publish_at": "2026-12-17T09:30:00+02:00",
+   "media": [
+    "S-007A_Thu17-0930-a-or-b.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4053984398923464219",
+   "media_id": "18118935776034345",
+   "published_at": "2026-12-17T07:30:15+00:00"
+  },
+  {
+   "code": "S-007B",
+   "type": "STORIES",
+   "publish_at": "2026-12-17T20:00:00+02:00",
+   "media": [
+    "S-007B_Thu17-2000-a-or-b-answer.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4054301808934896893",
+   "media_id": "17927750262225877",
+   "published_at": "2026-12-17T18:00:17+00:00"
+  },
+  {
+   "code": "S-008A",
+   "type": "STORIES",
+   "publish_at": "2026-12-18T11:00:00+02:00",
+   "media": [
+    "S-008A_Fri18-1100-ask.jpg"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4054754628205481737",
+   "media_id": "18085492187370407",
+   "published_at": "2026-12-18T09:00:39+00:00"
+  },
+  {
+   "code": "S-009",
+   "type": "STORIES",
+   "publish_at": "2026-12-18T19:00:00+02:00",
+   "media": [
+    "S-009_Fri18-1900-still.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18020761943753062",
+     "permalink": "https://www.instagram.com/stories/yessai.studio/4054996130370217606",
+     "published_at": "2026-12-18T17:00:20+00:00"
     }
-  ]
+   },
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4054996130370217606",
+   "media_id": "18020761943753062",
+   "published_at": "2026-12-18T17:00:20+00:00"
+  },
+  {
+   "code": "S-010",
+   "type": "STORIES",
+   "publish_at": "2026-12-19T12:00:00+02:00",
+   "media": [
+    "S-010_Sat19-1200-napkin.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18043535828845630",
+     "permalink": "https://www.instagram.com/stories/yessai.studio/4055509821934802296",
+     "published_at": "2026-12-19T10:00:16+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "987161360920498",
+     "permalink": null,
+     "published_at": "2026-12-19T10:00:16+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4055509821934802296",
+   "media_id": "18043535828845630",
+   "published_at": "2026-12-19T10:00:16+00:00"
+  },
+  {
+   "code": "R-002",
+   "type": "REELS",
+   "publish_at": "2026-12-17T18:30:00+02:00",
+   "media": [
+    "R-002.mp4"
+   ],
+   "caption": "Infinity-edge pools, explained.\n\nWhere the water ends,\nthe sea begins.\nOne wall, lowered with care.\nA waterfall nobody sees.\n\nSend this to someone with a sea view.\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #infinitypool #pooldesign",
+   "cover_ms": 3300,
+   "trial": null,
+   "status": "published",
+   "permalink": "https://www.instagram.com/reel/DhDnJBPyKj7/",
+   "media_id": "17922016062558342",
+   "published_at": "2026-12-17T16:30:21+00:00"
+  },
+  {
+   "code": "S-011",
+   "type": "STORIES",
+   "publish_at": "2026-12-17T18:45:00+02:00",
+   "media": [
+    "S-011_Thu17-1845-new-reel.mp4"
+   ],
+   "caption": "",
+   "status": "published",
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4054263710339221393",
+   "media_id": "18036425594914996",
+   "published_at": "2026-12-17T16:45:13+00:00"
+  },
+  {
+   "code": "C-001",
+   "type": "CAROUSEL",
+   "publish_at": "2026-12-18T17:00:00+02:00",
+   "media": [
+    "C-001_01.jpg",
+    "C-001_02.jpg",
+    "C-001_03.jpg",
+    "C-001_04.jpg",
+    "C-001_05.jpg",
+    "C-001_06.jpg",
+    "C-001_07.jpg",
+    "C-001_08.jpg",
+    "C-001_09.jpg"
+   ],
+   "caption": "Waterfront design, one section from street to sea.\n\nSlow the car.\nLet the rain in.\nShade the walk.\nThen step back.\n\nThe sea never needed our help. The way to it did.\n\nSend this to someone working on a waterfront.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #waterfront #publicrealm",
+   "status": "published",
+   "note": "From street to sea",
+   "permalink": "https://www.instagram.com/p/DhGBsUMEYgS/",
+   "media_id": "17921712720261990",
+   "published_at": "2026-12-18T15:00:22+00:00"
+  },
+  {
+   "code": "C-002",
+   "type": "CAROUSEL",
+   "publish_at": "2026-12-22T18:30:00+02:00",
+   "media": [
+    "C-002_01.jpg",
+    "C-002_02.jpg",
+    "C-002_03.jpg",
+    "C-002_04.jpg",
+    "C-002_05.jpg",
+    "C-002_06.jpg",
+    "C-002_07.jpg"
+   ],
+   "caption": "Skimmer, overflow and infinity pools, compared.\n\nEvery pool ends somewhere.\nAt a wall. At your feet. At the sky.\n\nChoose the edge before the tiles.\n\nSend this to someone planning a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #infinitypool",
+   "status": "approved",
+   "note": "Three ways to end a pool",
+   "platforms": [
+    "IG",
+    "FB"
+   ]
+  },
+  {
+   "code": "C-001-FB",
+   "type": "CAROUSEL",
+   "publish_at": "2026-12-26T18:30:00+02:00",
+   "media": [
+    "C-001_01.jpg",
+    "C-001_02.jpg",
+    "C-001_03.jpg",
+    "C-001_04.jpg",
+    "C-001_05.jpg",
+    "C-001_06.jpg",
+    "C-001_07.jpg",
+    "C-001_08.jpg",
+    "C-001_09.jpg"
+   ],
+   "caption": "Waterfront design, one section from street to sea.\n\nSlow the car.\nLet the rain in.\nShade the walk.\nThen step back.\n\nThe sea never needed our help. The way to it did.\n\nSend this to someone working on a waterfront.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #waterfront #publicrealm",
+   "platforms": [
+    "FB"
+   ],
+   "status": "approved",
+   "note": "Facebook catch-up"
+  },
+  {
+   "code": "R-001-FB",
+   "type": "REELS",
+   "publish_at": "2026-12-19T18:30:00+02:00",
+   "media": [
+    "R-001.mp4"
+   ],
+   "caption": "Deck-level overflow pools, explained.\n\nNo edge.\nNo line.\nJust water, held to the brim.\n\nSend this to someone building a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #overflowpool",
+   "platforms": [
+    "FB"
+   ],
+   "status": "published",
+   "note": "Facebook catch-up",
+   "results": {
+    "FB": {
+     "status": "published",
+     "id": "2240273906924689",
+     "permalink": "/reel/2240273906924689/",
+     "published_at": "2026-12-19T16:30:17+00:00"
+    }
+   },
+   "permalink": "/reel/2240273906924689/",
+   "media_id": "2240273906924689",
+   "published_at": "2026-12-19T16:30:17+00:00"
+  },
+  {
+   "code": "R-002-FB",
+   "type": "REELS",
+   "publish_at": "2026-12-20T18:30:00+02:00",
+   "media": [
+    "R-002.mp4"
+   ],
+   "caption": "Infinity-edge pools, explained.\n\nWhere the water ends,\nthe sea begins.\nOne wall, lowered with care.\nA waterfall nobody sees.\n\nSend this to someone with a sea view.\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #infinitypool #pooldesign",
+   "platforms": [
+    "FB"
+   ],
+   "status": "approved",
+   "note": "Facebook catch-up"
+  },
+  {
+   "code": "R-003",
+   "type": "REELS",
+   "publish_at": "2026-12-21T18:30:00+02:00",
+   "media": [
+    "R-003.mp4"
+   ],
+   "caption": "Pool skimmers, explained.\n\nThe water leaves quietly.\nThrough one small slot,\nit comes back clean.\n\nSend this to someone building a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #swimmingpool",
+   "cover_ms": 3500,
+   "trial": null,
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in chat 19 Dec (preview v8)"
+  },
+  {
+   "code": "S-012",
+   "type": "STORIES",
+   "publish_at": "2026-12-20T19:00:00+02:00",
+   "media": [
+    "S-012_Sun20-1900-behind-the-reel.mp4"
+   ],
+   "caption": "",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in the 19 Dec batch"
+  },
+  {
+   "code": "S-013",
+   "type": "STORIES",
+   "publish_at": "2026-12-21T10:00:00+02:00",
+   "media": [
+    "S-013_Mon21-1000-still.mp4"
+   ],
+   "caption": "",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in the 19 Dec batch"
+  },
+  {
+   "code": "S-014",
+   "type": "STORIES",
+   "publish_at": "2026-12-21T18:45:00+02:00",
+   "media": [
+    "S-014_Mon21-1845-new-reel.mp4"
+   ],
+   "caption": "",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in the 19 Dec batch"
+  }
+ ]
 }
