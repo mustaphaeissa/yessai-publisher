@@ -291,6 +291,23 @@
       ],
       "status": "approved",
       "note": "Facebook catch-up"
+    },
+    {
+      "code": "R-003",
+      "type": "REELS",
+      "publish_at": "2026-12-21T18:30:00+02:00",
+      "media": [
+        "R-003.mp4"
+      ],
+      "caption": "Pool skimmers, explained.\n\nThe water leaves quietly.\nThrough one small slot,\nit comes back clean.\n\nSend this to someone building a pool.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #pooldesign #swimmingpool",
+      "cover_ms": 3500,
+      "trial": null,
+      "platforms": [
+        "IG",
+        "FB"
+      ],
+      "status": "approved",
+      "note": "approved in chat 19 Dec (preview v8)"
     }
   ]
 }
