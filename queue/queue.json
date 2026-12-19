@@ -308,6 +308,51 @@
       ],
       "status": "approved",
       "note": "approved in chat 19 Dec (preview v8)"
+    },
+    {
+      "code": "S-012",
+      "type": "STORIES",
+      "publish_at": "2026-12-20T19:00:00+02:00",
+      "media": [
+        "S-012_Sun20-1900-behind-the-reel.mp4"
+      ],
+      "caption": "",
+      "platforms": [
+        "IG",
+        "FB"
+      ],
+      "status": "approved",
+      "note": "approved in the 19 Dec batch"
+    },
+    {
+      "code": "S-013",
+      "type": "STORIES",
+      "publish_at": "2026-12-21T10:00:00+02:00",
+      "media": [
+        "S-013_Mon21-1000-still.mp4"
+      ],
+      "caption": "",
+      "platforms": [
+        "IG",
+        "FB"
+      ],
+      "status": "approved",
+      "note": "approved in the 19 Dec batch"
+    },
+    {
+      "code": "S-014",
+      "type": "STORIES",
+      "publish_at": "2026-12-21T18:45:00+02:00",
+      "media": [
+        "S-014_Mon21-1845-new-reel.mp4"
+      ],
+      "caption": "",
+      "platforms": [
+        "IG",
+        "FB"
+      ],
+      "status": "approved",
+      "note": "approved in the 19 Dec batch"
     }
   ]
 }
