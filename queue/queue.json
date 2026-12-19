@@ -228,7 +228,7 @@
   {
    "code": "C-001-FB",
    "type": "CAROUSEL",
-   "publish_at": "2026-12-18T20:30:00+02:00",
+   "publish_at": "2026-12-22T18:30:00+02:00",
    "media": [
     "C-001_01.jpg",
     "C-001_02.jpg",
@@ -244,15 +244,8 @@
    "platforms": [
     "FB"
    ],
-   "status": "failed",
-   "note": "Facebook catch-up",
-   "results": {
-    "FB": {
-     "status": "failed",
-     "error": "FB POST 791722430691131/feed: 400 {\"error\":{\"message\":\"Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aesfgnxb1dbtKXRr12eF7eeXusnt0hi5yFx3LiQxjMsrGgJPz5hWm2nF2YCwvwAFYvaUHlTFjtgD9enBRyE5ytqB9DXwSlmGuXnWvrKRrJlHeqJxDM8XPOy81b0FMRcGIMbfflWqb_VuUSq_OiHr6I4iK94z_M7bftYX4zMXhlIimb_s-uc5xHvf"
-    }
-   },
-   "error": "FB: FB POST 791722430691131/feed: 400 {\"error\":{\"message\":\"Confirm your identity before you can publish as this Page. Open the Facebook app on your phone and follow the instructions.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aesfgnxb1dbtKXRr12eF7eeXusnt0hi5yFx3LiQxjMsrGgJPz5hWm2nF2YCwvwAFYvaUHlTFjtgD9enBRyE5ytqB9DXwSlmGuXnWvrKRrJlHeqJxDM8XPOy81b0FMRcGIMbfflWqb_VuUSq_OiHr6I4iK94z_M7bftYX4zMXhlIimb_s-uc5xHvf"
+   "status": "approved",
+   "note": "Facebook catch-up"
   },
   {
    "code": "R-001-FB",
