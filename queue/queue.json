@@ -328,8 +328,25 @@
     "IG",
     "FB"
    ],
-   "status": "approved",
-   "note": "approved in chat 19 Dec (preview v8)"
+   "status": "published",
+   "note": "approved in chat 19 Dec (preview v8)",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18224236435348889",
+     "permalink": "https://www.instagram.com/reel/DhN6VXvzG1C/",
+     "published_at": "2026-12-21T16:30:29+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "1849994532817849",
+     "permalink": "/reel/1849994532817849/",
+     "published_at": "2026-12-21T16:30:29+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/reel/DhN6VXvzG1C/",
+   "media_id": "18224236435348889",
+   "published_at": "2026-12-21T16:30:29+00:00"
   },
   {
    "code": "S-012",
