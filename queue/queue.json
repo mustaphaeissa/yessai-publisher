@@ -424,8 +424,25 @@
     "IG",
     "FB"
    ],
-   "status": "approved",
-   "note": "approved in the 19 Dec batch"
+   "status": "published",
+   "note": "approved in the 19 Dec batch",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18657896815038806",
+     "permalink": "https://www.instagram.com/stories/yessai.studio/4057163238885199571",
+     "published_at": "2026-12-21T16:45:12+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "2728003987650748",
+     "permalink": null,
+     "published_at": "2026-12-21T16:45:12+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4057163238885199571",
+   "media_id": "18657896815038806",
+   "published_at": "2026-12-21T16:45:12+00:00"
   }
  ]
 }
