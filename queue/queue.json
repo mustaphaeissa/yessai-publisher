@@ -491,6 +491,20 @@
     "FB"
    ],
    "status": "approved"
+  },
+  {
+   "code": "S-030",
+   "type": "STORIES",
+   "publish_at": "2026-12-22T20:00:00+02:00",
+   "media": [
+    "S-030.mp4"
+   ],
+   "caption": "",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved"
   }
  ]
 }
