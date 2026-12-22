@@ -495,7 +495,7 @@
   {
    "code": "S-030",
    "type": "STORIES",
-   "publish_at": "2026-12-22T20:00:00+02:00",
+   "publish_at": "2026-12-23T10:00:00+02:00",
    "media": [
     "S-030.mp4"
    ],
@@ -504,8 +504,7 @@
     "IG",
     "FB"
    ],
-   "status": "hold",
-   "note": "held by user 22 Dec 19:39, redo pending approval"
+   "status": "approved"
   }
  ]
 }
