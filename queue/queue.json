@@ -490,7 +490,24 @@
     "IG",
     "FB"
    ],
-   "status": "approved"
+   "status": "published",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "17899473453653620",
+     "permalink": "https://www.instagram.com/reel/DhTD7oKJbyg/",
+     "published_at": "2026-12-23T16:30:32+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "1112256901826740",
+     "permalink": "/reel/1112256901826740/",
+     "published_at": "2026-12-23T16:30:32+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/reel/DhTD7oKJbyg/",
+   "media_id": "17899473453653620",
+   "published_at": "2026-12-23T16:30:32+00:00"
   },
   {
    "code": "S-030",
