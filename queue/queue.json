@@ -552,7 +552,24 @@
     "IG",
     "FB"
    ],
-   "status": "approved"
+   "status": "published",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18615061960071382",
+     "permalink": "https://www.instagram.com/stories/yessai.studio/4058612485374394663",
+     "published_at": "2026-12-23T16:45:14+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "3345956492263651",
+     "permalink": null,
+     "published_at": "2026-12-23T16:45:14+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4058612485374394663",
+   "media_id": "18615061960071382",
+   "published_at": "2026-12-23T16:45:14+00:00"
   }
  ]
 }
