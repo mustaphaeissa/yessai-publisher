@@ -504,7 +504,24 @@
     "IG",
     "FB"
    ],
-   "status": "approved"
+   "status": "published",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18122406728111573",
+     "permalink": "https://www.instagram.com/stories/yessai.studio/4058348160260923624",
+     "published_at": "2026-12-23T08:00:18+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "1493915106032845",
+     "permalink": null,
+     "published_at": "2026-12-23T08:00:18+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4058348160260923624",
+   "media_id": "18122406728111573",
+   "published_at": "2026-12-23T08:00:18+00:00"
   },
   {
    "code": "S-031",
