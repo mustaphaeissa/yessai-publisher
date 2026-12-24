@@ -677,6 +677,68 @@
    ],
    "status": "approved",
    "note": "approved in chat 24 Dec"
+  },
+  {
+   "code": "R-006",
+   "type": "REELS",
+   "publish_at": "2026-12-30T18:30:00+02:00",
+   "media": [
+    "R-006.mp4"
+   ],
+   "caption": "Rain gardens in streets, explained.\n\nThe kerb kept the rain out.\nWe lowered it.\nRain walks in. Cars don't.\n\nSend this to someone who designs streets.\n\nDM for landscape projects inquiries\nor email projects@yessaistudio.com\nyessaistudio.com\n\n#landscape #landscapearchitecture #landscapedesign #stormwater #raingarden",
+   "cover_ms": 3500,
+   "trial": null,
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in chat 24 Dec"
+  },
+  {
+   "code": "S-021",
+   "type": "STORIES",
+   "publish_at": "2026-12-29T20:00:00+02:00",
+   "media": [
+    "S-021.mp4"
+   ],
+   "caption": "",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in chat 24 Dec"
+  },
+  {
+   "code": "S-022",
+   "type": "STORIES",
+   "publish_at": "2026-12-30T10:00:00+02:00",
+   "media": [
+    "S-022.mp4"
+   ],
+   "caption": "",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in chat 24 Dec"
+  },
+  {
+   "code": "S-023",
+   "type": "STORIES",
+   "publish_at": "2026-12-30T18:45:00+02:00",
+   "media": [
+    "S-023.mp4"
+   ],
+   "caption": "",
+   "platforms": [
+    "IG",
+    "FB"
+   ],
+   "status": "approved",
+   "note": "approved in chat 24 Dec"
   }
  ]
 }
