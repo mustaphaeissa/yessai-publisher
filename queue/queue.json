@@ -502,7 +502,23 @@
     "IG",
     "FB"
    ],
-   "status": "approved"
+   "status": "failed",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "18168116011503722",
+     "permalink": "https://www.instagram.com/reel/Dhf74unuQFs/",
+     "published_at": "2026-12-28T16:30:23+00:00"
+    },
+    "FB": {
+     "status": "failed",
+     "error": "FB GET 1198086106053002: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '1198086106053002' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AW29chy5TBGuNxvI7Vt1vCq\"}}"
+    }
+   },
+   "permalink": "https://www.instagram.com/reel/Dhf74unuQFs/",
+   "media_id": "18168116011503722",
+   "published_at": "2026-12-28T16:30:23+00:00",
+   "error": "FB: FB GET 1198086106053002: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '1198086106053002' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AW29chy5TBGuNxvI7Vt1vCq\"}}"
   },
   {
    "code": "R-003C",
