@@ -739,8 +739,25 @@
     "IG",
     "FB"
    ],
-   "status": "approved",
-   "note": "approved in chat 24 Dec"
+   "status": "published",
+   "note": "approved in chat 24 Dec",
+   "results": {
+    "IG": {
+     "status": "published",
+     "id": "17973724101243637",
+     "permalink": "https://www.instagram.com/stories/yessai.studio/4061972148639234876",
+     "published_at": "2026-12-28T08:00:28+00:00"
+    },
+    "FB": {
+     "status": "published",
+     "id": "2432010790902121",
+     "permalink": null,
+     "published_at": "2026-12-28T08:00:28+00:00"
+    }
+   },
+   "permalink": "https://www.instagram.com/stories/yessai.studio/4061972148639234876",
+   "media_id": "17973724101243637",
+   "published_at": "2026-12-28T08:00:28+00:00"
   },
   {
    "code": "S-020",
